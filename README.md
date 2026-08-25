@@ -1,23 +1,29 @@
-# A propos de moi :D
+# Bryan
 
 Maths / AI student.
 
-I spend a ridiculous amount of time watching productivity tools on YouTube and X.
+I spend a ridiculous amount of time watching productivity tools on YouTube and X. I just love that space.
 
-### Stack & tools
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/)
+[![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
+[![Neovim](https://img.shields.io/badge/Neovim-57A143?style=flat&logo=neovim&logoColor=white)](https://neovim.io/)
+[![Raycast](https://img.shields.io/badge/Raycast-FF6363?style=flat&logo=raycast&logoColor=white)](https://www.raycast.com/)
+[![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)](https://kernel.org/)
 
-- **Python** · **SQL**
-- **Typst**
-- **Raycast** — daily driver
-- **OpenCode**
-- **Neovim** / LazyVim — getting deep into it
-- **TUI** enthusiast
-- **Git**
+**Currently exploring** Linux setups — Omarchy, Fedora, KDE.
 
-Currently exploring Linux setups (Omarchy, Fedora, KDE)
+## Stack & tools
 
-### Into
+| | |
+|---|---|
+| Languages | Python · SQL |
+| Docs | Typst |
+| Daily | Raycast |
+| Editors | Neovim / LazyVim · OpenCode |
+| Also | TUIs · Git |
 
-Productivity tools, DX, AI workflows, Neovim / TUIs, NBA, music.
+## Into
 
-[GitHub](https://github.com/oftenbryan) · [LinkedIn](https://linkedin.com/in/bryan-jienu)
+Productivity tools · DX · AI workflows · Neovim / TUIs · NBA · music
+
+[LinkedIn](https://linkedin.com/in/bryan-jienu)
