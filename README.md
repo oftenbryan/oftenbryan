@@ -15,6 +15,6 @@ I edit in LazyVim, write docs in Typst, and I am getting into TUIs and OpenCode.
 
 ## Into
 
-Productivity tools, DX, AI workflows, NBA, music.
+Productivity tools, DX, AI workflows, NBA, R&B.
 
 [LinkedIn](https://linkedin.com/in/bryan-jienu)
