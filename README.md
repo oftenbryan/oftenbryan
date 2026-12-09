@@ -1,20 +1,17 @@
 # Bryan
 
-Maths / AI student.
+Maths + AI. Terminal by preference, Raycast for everything else.
 
-I spend a ridiculous amount of time watching productivity tools on YouTube and X. I just love that stuff.
+Collector of tools, lost in note-taking rabbit holes, too many apps installed, mostly organized.
 
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/)
-[![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
-[![Raycast](https://img.shields.io/badge/Raycast-FF6363?style=flat&logo=raycast&logoColor=white)](https://www.raycast.com/)
-[![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)](https://kernel.org/)
+<p>
+<img src="https://api.iconify.design/simple-icons/python.svg?color=%238B949E&height=24" height="24" alt="Python">&nbsp;&nbsp;&nbsp;
+<img src="https://api.iconify.design/simple-icons/postgresql.svg?color=%238B949E&height=24" height="24" alt="SQL">&nbsp;&nbsp;&nbsp;
+<img src="https://api.iconify.design/simple-icons/neovim.svg?color=%238B949E&height=24" height="24" alt="LazyVim">&nbsp;&nbsp;&nbsp;
+<img src="https://api.iconify.design/simple-icons/typst.svg?color=%238B949E&height=24" height="24" alt="Typst">&nbsp;&nbsp;&nbsp;
+<img src="https://api.iconify.design/simple-icons/opencode.svg?color=%238B949E&height=24" height="24" alt="OpenCode">&nbsp;&nbsp;&nbsp;
+<img src="https://api.iconify.design/simple-icons/raycast.svg?color=%238B949E&height=24" height="24" alt="Raycast">
+</p>
 
-Currently exploring Linux setups: Omarchy, Fedora, KDE.
-
-I edit in LazyVim, write docs in Typst, and I am getting into TUIs and OpenCode.
-
-## Into
-
-Productivity tools, DX, AI workflows, NBA, R&B.
-
-[LinkedIn](https://linkedin.com/in/bryan-jienu)
+Lately: agents, TUIs, anything with good DX.
+Off the clock: "Basketball is my favorite sport", R&B on repeat.
